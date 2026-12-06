@@ -6,18 +6,24 @@
 
 ## What I worked on this week
 
-_Big Project work, learning-goal work, or both._
+Big project work and individual learning goals
 
 ## What I produced
 
-_Files, links, screenshots. If it is in this folder, say what it is._
+Overview of specifications of three different LLM chatbots and hypotheses I want to test on them.
+
+Succesful completion of a course on understanding the EU AI act.
+
+Collection of sources usable for our RAG system. (information for immigrants new to the hague)
 
 ## Learning goals
 
 _Which of your three learning goals did you move forward this week, and how?_
 
 - **Goal 1:**
+    watched a 3 hour deep dive into how llms work. chose suitable chatbots for my hands-on evaluation.
 - **Goal 2:**
+    completed a online course on EU AI act.
 - **Goal 3:**
 
 ## What was difficult

@@ -98,4 +98,4 @@ _Update this as you go through Term 2. Short entries are fine - but date them._
 
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+|6. Dec.| Completed Alison course on AI Act | Overview of topics and regulations covered by AI act |
