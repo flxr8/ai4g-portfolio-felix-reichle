@@ -95,5 +95,6 @@ gantt
 _Update this as you go through Term 2. Short entries are fine - but date them._
 
 | Date | What I did | Where I am now |
+|------|------------|----------------|
 | 5. Dec. | Watch "Deep Dive into LLMs like ChatGPT" by Andrej Karpathy | Refreshed memory of which training methods are used in LLMs, better understanding of the reasoning behind them |
 | 6. Dec. | Research chatbots to compare in my analysis, create hypotheses for my tests | Deepened understanding of differences between pure models and wrapped chatbots |
