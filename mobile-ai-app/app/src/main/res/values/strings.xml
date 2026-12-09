@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Lyrics</string>
+    <string name="hint_idle">Halte den Knopf gedrückt und sprich</string>
+    <string name="hint_listening">Ich höre zu …</string>
+    <string name="empty_lyrics">Sag etwas …</string>
+    <string name="not_understood">Nicht verstanden – versuch z. B. „Mache den Hintergrund blau“</string>
+    <string name="error_prefix">Fehler: %1$s</string>
+    <string name="mic_denied">Ohne Mikrofonzugriff kann ich nicht zuhören. Tippe erneut auf den Knopf, um ihn zu erlauben.</string>
+    <string name="mic_denied_permanently">Mikrofonzugriff ist blockiert. Tippe hier, um ihn in den Einstellungen zu erlauben.</string>
+    <string name="ptt_description">Gedrückt halten zum Sprechen</string>
+</resources>

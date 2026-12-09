@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoiceLyrics" parent="android:Theme.Material.NoActionBar">
+        <!-- Matches the default AppearanceState background to avoid a flash on start. -->
+        <item name="android:windowBackground">@color/default_background</item>
+    </style>
+</resources>
