@@ -98,4 +98,4 @@ _Update this as you go through Term 2. Short entries are fine - but date them._
 
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| 9. Dec. | App setup | refreshed knowledge of kotlin basics |
